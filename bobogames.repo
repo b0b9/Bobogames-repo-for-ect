@@ -1,0 +1,6 @@
+[bobogames-repo]
+name=Bobogames
+baseurl=https://raw.githubusercontent.com/b0b9/bobogames-repo/refs/heads/master/x86_64
+enabled=1
+enabled_metadata=1
+gpgcheck=0   
